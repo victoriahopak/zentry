@@ -1,0 +1,46 @@
+.selectGroup {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.selectWrapper {
+  position: relative;
+}
+
+.select {
+  width: 100%;
+  padding: 16px 20px;
+  font-size: 1rem;
+  font-weight: 500;
+  box-sizing: border-box;
+
+  background-color: transparent;
+  color: var(--text-light);
+  border: 1px solid var(--text-muted);
+  border-radius: 12px;
+
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+
+  &:focus {
+    outline: 2px solid var(--text-light);
+  }
+}
+
+.selectWrapper::after {
+  content: '▼';
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%) scale(0.8);
+  color: var(--text-muted);
+  pointer-events: none;
+}

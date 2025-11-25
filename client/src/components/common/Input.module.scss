@@ -1,0 +1,43 @@
+.inputGroup {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.input {
+  width: 100%;
+  padding: 16px 20px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 500;
+  box-sizing: border-box;
+
+  &:focus {
+    outline: 2px solid var(--text-light);
+  }
+}
+
+.light {
+  background-color: var(--input-background);
+  color: var(--text-dark);
+  &::placeholder {
+    color: #595854;
+    font-weight: 500;
+  }
+}
+
+.dark {
+  background-color: transparent;
+  color: var(--text-light);
+  border: 1px solid var(--text-muted,);
+  &::placeholder {
+    color: var(--text-muted,);
+  }
+}

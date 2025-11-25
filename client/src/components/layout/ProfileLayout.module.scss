@@ -1,0 +1,59 @@
+.profileContent {
+  display: flex;
+  width: 100%;
+  max-width: 1000px;
+  gap: 48px;
+}
+
+.sidebar {
+  flex: 0 0 200px;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.navLink {
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--text-muted, #888);
+  transition: color 0.2s;
+  padding: 4px 0;
+
+  &:hover {
+    color: var(--text-light);
+  }
+}
+
+.active {
+  color: var(--text-light);
+  font-weight: 700;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .profileContent {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .sidebar {
+    flex-basis: auto;
+    width: 100%;
+  }
+  .nav {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .navLink {
+    font-size: 0.9rem;
+  }
+}

@@ -19,9 +19,12 @@ module.exports = {
       version: 'detect',
     },
   },
+  globals: {
+    VANTA: 'readonly',
+  },
   rules: {
     'react-refresh/only-export-components': 'warn',
-    'react/prop-types': 'off', // Вимикаємо перевірку prop-types
+    'react/prop-types': 'off',
   },
   ignorePatterns: ['dist', '.eslintrc.cjs', 'vite.config.js'],
 };

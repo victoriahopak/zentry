@@ -1,0 +1,104 @@
+.page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+  min-height: 500px;
+  display: flex;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.panel {
+  width: 50%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.form {
+  width: 100%;
+  max-width: 350px;
+  display: flex;
+  flex-direction: column;
+
+  .formTitle {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-light);
+    margin-bottom: 24px;
+  }
+
+  .forgotLink {
+    align-self: flex-end;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-top: -10px;
+    margin-bottom: 24px;
+
+    &:hover {
+      color: var(--text-light);
+    }
+  }
+
+  .button {
+    width: 100%;
+  }
+}
+
+.panelContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 16px;
+
+  .title {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: var(--text-light);
+  }
+
+  .subtitle {
+    font-size: 1rem;
+    color: var(--text-muted);
+  }
+
+  .button {
+    min-width: 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 20px;
+  }
+  .container {
+    flex-direction: column;
+    min-height: auto;
+  }
+  .panel {
+    width: 100%;
+    min-height: 300px;
+    padding: 32px;
+    align-items: center;
+  }
+
+  :global(#root) .container:has(.formTitle:contains('Registration')) {
+    .panel:first-child {
+      order: 1;
+    }
+    .panel:last-child {
+      order: 2;
+    }
+  }
+}

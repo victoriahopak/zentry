@@ -1,0 +1,125 @@
+.container {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  padding: 0 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 800px;
+  background-color: transparent;
+  border-radius: 16px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tabs {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+
+  & > button {
+    padding: 12px 20px;
+    font-size: 0.9rem;
+  }
+}
+
+.timer {
+  font-size: 7rem;
+  font-weight: 700;
+  color: var(--text-light);
+  margin-bottom: 24px;
+}
+
+.startButton {
+  width: 200px;
+  font-size: 1.25rem;
+  padding: 16px 24px;
+  border-radius: 16px;
+}
+
+.focusText {
+  margin-top: 16px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--text-light);
+  opacity: 0.8;
+}
+
+.moodContainer {
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.moodTitle {
+  position: absolute;
+  top: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-light);
+  text-align: center;
+  width: 100%;
+}
+
+.moodContainer {
+  margin-top: 40px;
+}
+
+.arrowLeft, .arrowRight {
+  font-size: 2.5rem;
+  color: var(--text-light);
+  cursor: pointer;
+  opacity: 0.5;
+  user-select: none;
+  transition: opacity 0.2s;
+  padding: 0 10px;
+
+  &:hover {
+    opacity: 1;
+  }
+}
+
+.moodGrid {
+  width: 100%;
+  max-width: 800px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.otherLinks {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+@media (max-width: 768px) {
+  .timer {
+    font-size: 5rem;
+  }
+  .tabs {
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .moodGrid {
+    grid-template-columns: 1fr;
+  }
+  .arrowLeft, .arrowRight {
+    display: none;
+  }
+}

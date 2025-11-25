@@ -1,0 +1,28 @@
+.otherCard {
+  width: 100%;
+  height: 150px;
+  background-color: var(--button-dark);
+  border-radius: 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--input-background);
+
+  text-decoration: none;
+  transition: transform 0.2s ease-in-out;
+  cursor: pointer;
+
+  &:hover {
+    background-color: var(--input-background);
+    color: var(--text-dark);
+    transition: all 0.4s ease-in-out;
+  }
+}
+
+.content {
+  z-index: 2;
+}

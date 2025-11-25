@@ -1,0 +1,77 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--text-light);
+  margin-bottom: 48px;
+}
+
+.cardGrid {
+  display: flex;
+  gap: 32px;
+  width: 100%;
+  max-width: 1000px;
+  justify-content: center;
+}
+
+.card {
+  flex: 1;
+  height: 350px;
+  border: 3px solid var(--input-background);
+  border-radius: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+}
+
+.card:hover {
+  background-color: var(--text-light);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  .cardContent{
+    color: var(--text-dark);
+  }
+  transition: all 0.4s ease-in-out;
+}
+
+.cardContent {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--input-background);
+  letter-spacing: 1px;
+  line-height: 1.3;
+}
+
+.cardContent:hover {
+  color: var(--text-dark);
+}
+
+@media (max-width: 768px) {
+  .cardGrid {
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+  }
+  .card {
+    height: 200px;
+    width: 100%;
+    max-width: 350px;
+  }
+  .title {
+    font-size: 1.5rem;
+  }
+  .cardContent {
+    font-size: 1.5rem;
+  }
+}

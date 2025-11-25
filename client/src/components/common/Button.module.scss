@@ -1,0 +1,58 @@
+.btn {
+  padding: 16px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  display: inline-block;
+  text-align: center;
+  min-width: 150px;
+
+  &:hover {
+    opacity: 0.85;
+  }
+}
+
+.dark-rect {
+  background-color: var(--button-dark, #2A2A2A);
+  color: var(--text-light);
+  border-radius: 12px;
+}
+
+.light-pill {
+  background-color: var(--input-background, #D4D2CA);
+  color: var(--text-dark);
+  border-radius: 999px;
+  padding: 14px 24px;
+}
+
+.outline-pill {
+  background-color: transparent;
+  color: var(--input-background, #D4D2CA);
+  border: 2px solid var(--input-background, #D4D2CA);
+  border-radius: 999px;
+  padding: 14px 24px;
+
+  &:hover {
+    background-color: var(--input-background, #D4D2CA);
+    color: var(--text-dark);
+    opacity: 1;
+  }
+}
+
+.outline-dark {
+  background-color: transparent;
+  color: var(--text-light);
+  border: 1px solid var(--text-muted, #555);
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-weight: 500;
+
+  &:hover {
+    background-color: var(--text-light);
+    color: var(--text-dark);
+    border-color: var(--text-light);
+    opacity: 1;
+  }
+}

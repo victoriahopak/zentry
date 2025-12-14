@@ -6,6 +6,7 @@ import DashboardPage from './pages/DashboardPage';
 import TodoPage from './pages/TodoPage';
 import PomodoroPage from './pages/PomodoroPage';
 import MusicPage from './pages/MusicPage';
+import NotFoundPage from './pages/NotFoundPage';
 
 import MainLayout from './components/layout/MainLayout';
 import ProfileLayout from './components/layout/ProfileLayout';
@@ -35,6 +36,7 @@ function App() {
           <Route path="settings" element={<Settings />} />
         </Route>
       </Route>
+      <Route path="*" element={<NotFoundPage />} />
     </Routes>
   );
 }

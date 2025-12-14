@@ -1,0 +1,43 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  color: var(--text-light);
+}
+
+.content {
+  max-width: 600px;
+  padding: 40px;
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+}
+
+.errorCode {
+  font-size: 8rem;
+  font-weight: 900;
+  margin: 0;
+  color: var(--primary-green-light);
+  line-height: 1;
+  letter-spacing: -13px;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin: 20px 0;
+  font-weight: 700;
+}
+
+.description {
+  font-size: 1.1rem;
+  opacity: 0.8;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.homeButton {
+  min-width: 200px;
+  text-transform: uppercase;
+  font-weight: 700;
+}

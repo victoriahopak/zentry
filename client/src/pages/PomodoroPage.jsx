@@ -1,5 +1,5 @@
 import Button from '../components/common/Button';
-import MoodCard from '../components/common/MoodCard'; // Імпортуємо MoodCard
+import MoodCard from '../components/common/MoodCard';
 import OtherCard from '../components/common/OtherCard';
 import styles from './PomodoroPage.module.scss';
 

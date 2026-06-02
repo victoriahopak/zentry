@@ -7,6 +7,9 @@ const Input = ({
   label,
   variant = 'light',
   wrapperClassName = '',
+  value,
+  onChange,
+  error,
 }) => {
   return (
     <div className={`${styles.inputGroup} ${wrapperClassName}`}>
@@ -20,9 +23,11 @@ const Input = ({
         id={name}
         name={name}
         placeholder={placeholder}
-        className={`${styles.input} ${styles[variant]}`}
-        readOnly
+        className={`${styles.input} ${styles[variant]} ${error ? styles.inputError : ''}`}
+        value={value}
+        onChange={onChange}
       />
+      {error && <span className={styles.errorMessage}>{error}</span>}
     </div>
   );
 };

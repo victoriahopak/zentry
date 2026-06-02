@@ -1,104 +1,126 @@
-.page {
+/* client/src/pages/AuthForm.module.scss */
+
+.authPage {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 100%;
   min-height: 100vh;
-  padding: 40px;
+  padding: 20px;
+  box-sizing: border-box;
 }
 
-.container {
+.authContainer {
   width: 100%;
   max-width: 900px;
-  min-height: 500px;
-  display: flex;
-  border-radius: 20px;
+  display: flex; /* Це створює двоколонковий макет */
+  border-radius: 12px;
   overflow: hidden;
+  background-color: var(--card-background);
+  backdrop-filter: blur(10px);
+  min-height: 500px;
+
+  /* Тінь для глибини */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
 
-.panel {
-  width: 50%;
-  padding: 40px;
+.authForm, .authPrompt {
+  width: 50%; /* Кожна панель займає половину ширини */
+  padding: 50px;
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
-.form {
-  width: 100%;
-  max-width: 350px;
-  display: flex;
-  flex-direction: column;
+/* Ліва частина (на сторінці Login - це заклик, на Register - форма) */
+/* Права частина (на сторінці Login - це форма, на Register - заклик) */
 
-  .formTitle {
-    font-size: 2rem;
-    font-weight: 700;
+/* Стилі для форми */
+.authForm {
+  background-color: var(--background-dark); /* Темний фон для форми */
+
+  h2 {
     color: var(--text-light);
-    margin-bottom: 24px;
+    margin-top: 0;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 2rem;
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
   }
 
   .forgotLink {
-    align-self: flex-end;
+    align-self: flex-end; /* Вирівнювання праворуч */
+    margin-bottom: 20px;
     font-size: 0.9rem;
-    color: var(--text-muted);
-    margin-top: -10px;
-    margin-bottom: 24px;
+    color: #888;
+    text-decoration: none;
 
     &:hover {
       color: var(--text-light);
+      text-decoration: underline;
     }
   }
 
-  .button {
+  /* Кнопка на всю ширину */
+  button {
     width: 100%;
+    margin-top: 10px;
   }
 }
 
-.panelContent {
-  display: flex;
-  flex-direction: column;
+/* Стилі для заклику (панель з кнопкою переходу) */
+.authPrompt {
   align-items: center;
-  justify-content: center;
   text-align: center;
-  gap: 16px;
+  background-color: transparent; /* Прозорий або інший колір */
 
-  .title {
-    font-size: 2.25rem;
-    font-weight: 700;
+  h2 {
     color: var(--text-light);
+    margin-top: 0;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
   }
 
-  .subtitle {
-    font-size: 1rem;
-    color: var(--text-muted);
-  }
-
-  .button {
-    min-width: 200px;
+  p {
+    color: var(--text-light);
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+    opacity: 0.8;
   }
 }
 
+/* Логіка для зміни порядку/кольорів на сторінці Register.
+   Якщо ми хочемо, щоб на Register форма була зліва, а заклик справа,
+   ми можемо використати порядок (order) або просто структуру компонентів.
+   У поточному коді LoginPage: зліва authPrompt, справа authForm.
+   У RegisterPage: зліва authForm, справа authPrompt.
+
+   Тому нам потрібно, щоб .authForm завжди мав темний фон, а .authPrompt - прозорий (або навпаки, залежно від дизайну).
+   У вашому дизайні (974c4a.png) форма темна.
+*/
+
+/* Адаптивність для мобільних */
 @media (max-width: 768px) {
-  .page {
-    padding: 20px;
-  }
-  .container {
-    flex-direction: column;
+  .authContainer {
+    flex-direction: column; /* Вертикальний макет на мобільному */
+    max-width: 400px;
     min-height: auto;
   }
-  .panel {
+
+  .authForm, .authPrompt {
     width: 100%;
-    min-height: 300px;
-    padding: 32px;
-    align-items: center;
+    padding: 30px;
   }
 
-  :global(#root) .container:has(.formTitle:contains('Registration')) {
-    .panel:first-child {
-      order: 1;
-    }
-    .panel:last-child {
-      order: 2;
-    }
+  /* На мобільному міняємо порядок, щоб форма була першою (опціонально) */
+  /*
+  .authContainer {
+    flex-direction: column-reverse;
   }
+  */
 }

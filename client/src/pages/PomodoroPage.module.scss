@@ -44,6 +44,12 @@
   border-radius: 16px;
 }
 
+.activeTab {
+  background-color: var(--button-dark) !important;
+  color: var(--text-light) !important;
+  font-weight: 700;
+}
+
 .focusText {
   margin-top: 16px;
   font-size: 1.1rem;

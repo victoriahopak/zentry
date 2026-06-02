@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "email": "vikahopak1@gmail.com",
+      "password": "$2a$10$.tQIn3Su9FZsDEf.cdVJFu4eVf8Bp2aKQeJ2XBtRBNCchrjOuHueW",
+      "username": "viki",
+      "id": 1
+    }
+  ],
+  "tasks": [],
+  "settings": {
+    "pomodoro": 25,
+    "shortBreak": 5,
+    "longBreak": 15
+  }
+}

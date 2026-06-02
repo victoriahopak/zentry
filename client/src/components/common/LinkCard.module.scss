@@ -1,0 +1,25 @@
+.linkCard {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 30px;
+  background-color: transparent;
+  border: 2px dashed var(--primary-green);
+  border-radius: 16px;
+  color: var(--text-light);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+  transition: all 0.2s ease-in-out;
+  text-align: center;
+  min-height: 100px;
+  cursor: pointer;
+
+  &:hover {
+    background-color: var(--primary-green);
+    color: var(--text-dark);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(205, 238, 128, 0.2);
+  }
+}
